@@ -4,7 +4,7 @@
 
 **Planned:** 6 h (Learn 3 · Build and test 2.5 · Document 0.5) · **Suggested date:** 2026-11-08 (Sun). Shift freely, the order matters, not the date.
 
-**Status:** ✅ 
+**Status:** ⬜ not started  (change to 🟨 in progress or ✅ done)
 
 ## 🎯 Goal for today
 `POST /api/auth/login` returns a JWT, and a filter validates it on every protected request.
